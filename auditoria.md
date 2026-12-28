@@ -1,0 +1,11 @@
+## Cambio 1: quitar bloqueo de zoom
+- Fecha:
+- IA usada:
+- Lo que pedí (texto exacto):
+- Qué debía pasar:
+- Qué cambió (enlace al pull request):
+- Cómo lo probé y en qué celular:
+- Resultado: cumple / no cumple
+- Errores encontrados:
+- Decisión y motivo:
+- Qué aprendí:
